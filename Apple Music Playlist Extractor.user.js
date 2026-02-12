@@ -7,6 +7,7 @@
 // @match        https://music.apple.com/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=apple.com
 // @grant        none
+// @license       MIT
 // ==/UserScript==
 
 (function() {
@@ -186,5 +187,6 @@
     }
 
     setTimeout(createUI, 2000);
+
 
 })();
